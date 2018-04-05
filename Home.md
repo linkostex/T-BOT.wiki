@@ -8,8 +8,9 @@ Description : The T-BOT is using aluminium 2020 for the frame and 3d printed stu
 
 FEATURES :
 
-300 x 200 heatbed with magnetic/removable buildtak
-Custom shield for RAMPS 1.4 for the new Trinamics Silent drivers TMC2130
-wifi/ethernet/camera inside with RPI3
-custom PCB to power the RPI3 directly from the 12V power supply
-print from thingiverse directly from the printer touch screen
+* 300 x 200 heatbed with magnetic/removable buildtak
+* Custom shield for RAMPS 1.4 for the new Trinamics Silent drivers TMC2130
+* wifi/ethernet/camera inside with RPI3
+* custom PCB to power the RPI3 directly from the 12V power supply
+* print from thingiverse directly from the printer touch screen
+* other new features (extruder multiplexer?) will be added soon...
